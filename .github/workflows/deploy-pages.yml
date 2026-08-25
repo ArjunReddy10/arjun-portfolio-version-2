@@ -35,6 +35,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Prepare assets for GitHub Pages
+        run: mv dist/client/arjun-portfolio-version-2/_next dist/client/_next
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

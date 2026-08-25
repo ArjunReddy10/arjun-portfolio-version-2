@@ -32,9 +32,9 @@ const projects: Project[] = [
     visual: "scene",
     liveUrl: "https://arjunreddy10.github.io/gb-os-v2/",
     images: [
-      { src: "/gbos-home.jpg", alt: "GB.OS intelligent systems landing page" },
-      { src: "/gbos-research.jpg", alt: "GB.OS research publication database" },
-      { src: "/gbos-boot.jpg", alt: "GB.OS animated system boot interface" },
+      { src: "./gbos-home.jpg", alt: "GB.OS intelligent systems landing page" },
+      { src: "./gbos-research.jpg", alt: "GB.OS research publication database" },
+      { src: "./gbos-boot.jpg", alt: "GB.OS animated system boot interface" },
     ],
   },
   {
@@ -77,9 +77,9 @@ const projects: Project[] = [
     visual: "website",
     liveUrl: "https://arjunreddy10.github.io/seetha-kalyanam/",
     images: [
-      { src: "/seetha-home.jpg", alt: "Seetha Kalyanam production website landing page" },
-      { src: "/seetha-products.jpg", alt: "Seetha Kalyanam handmade product collection" },
-      { src: "/seetha-story.jpg", alt: "Seetha Kalyanam founder story section" },
+      { src: "./seetha-home.jpg", alt: "Seetha Kalyanam production website landing page" },
+      { src: "./seetha-products.jpg", alt: "Seetha Kalyanam handmade product collection" },
+      { src: "./seetha-story.jpg", alt: "Seetha Kalyanam founder story section" },
     ],
   },
 ];
@@ -116,7 +116,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
   if (type === "scene") {
     return (
       <div className="project-visual scene-visual" aria-hidden="true">
-        <img className="project-shot" src="/gbos-home.jpg" alt="" />
+        <img className="project-shot" src="./gbos-home.jpg" alt="" />
         <div className="shot-glow" />
         <div className="scene-chip chip-one">live system</div>
         <div className="scene-chip chip-two">interactive portfolio</div>
@@ -154,7 +154,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
 
   return (
     <div className="project-visual website-visual" aria-hidden="true">
-      <img className="project-shot seetha-shot" src="/seetha-home.jpg" alt="" />
+      <img className="project-shot seetha-shot" src="./seetha-home.jpg" alt="" />
       <div className="shot-glow warm" />
       <div className="glass website-label">Production website <span>↗</span></div>
     </div>
@@ -253,7 +253,7 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">See selected work <span>↘</span></a>
-            <a className="button glass" href="/arjun-reddy-banda-resume.pdf" target="_blank">View résumé <span>↗</span></a>
+            <a className="button glass" href="./arjun-reddy-banda-resume.pdf" target="_blank">View résumé <span>↗</span></a>
           </div>
           <div className="proof-row" aria-label="Core capabilities">
             <span>React + TypeScript</span><i />
@@ -265,7 +265,7 @@ export default function Home() {
         <div className="portrait-stage" aria-label="Portrait area ready for Arjun's photograph">
           <div className="portrait-cable" aria-hidden="true" />
           <div className="glass portrait-frame">
-            <img className="portrait-photo" src="/arjun-bridge.jpg" alt="Arjun Reddy Banda beneath the Manhattan Bridge in New York" />
+            <img className="portrait-photo" src="./arjun-bridge.jpg" alt="Arjun Reddy Banda beneath the Manhattan Bridge in New York" />
             <div className="portrait-shine" />
           </div>
           <div className="glass hanging-tag">Full-stack<br />developer</div>
@@ -385,7 +385,7 @@ export default function Home() {
       <section className="section about-section" id="about">
         <div className="glass about-panel reveal">
           <div className="about-photo">
-            <img src="/arjun-bridge.jpg" alt="Arjun Reddy Banda beneath the Manhattan Bridge in New York" />
+            <img src="./arjun-bridge.jpg" alt="Arjun Reddy Banda beneath the Manhattan Bridge in New York" />
             <span className="glass about-sticker">Richmond<br />based ✦</span>
           </div>
           <div className="about-copy">
@@ -413,7 +413,7 @@ export default function Home() {
           <div className="contact-actions">
             <a className="button button-primary" href="mailto:arjunreddybanda08@gmail.com">Email me <span>↗</span></a>
             <a className="button glass" href="tel:+18046160452">804-616-0452</a>
-            <a className="button glass" href="/arjun-reddy-banda-resume.pdf" target="_blank">Résumé</a>
+            <a className="button glass" href="./arjun-reddy-banda-resume.pdf" target="_blank">Résumé</a>
           </div>
           <div className="contact-orbit" aria-hidden="true"><i /><i /><i /><span>ARB</span></div>
         </div>
