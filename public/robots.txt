@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arjunreddy10.github.io/arjun-portfolio-version-2/sitemap.xml
